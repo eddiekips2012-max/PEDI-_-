@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#0A0A0B"/>
+  <circle cx="256" cy="256" r="154" fill="none" stroke="#FAFAFA" stroke-width="24"/>
+  <!-- Left ^ eye -->
+  <path d="M166 242l34-40 34 40" fill="none" stroke="#FAFAFA" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Right ^ eye -->
+  <path d="M278 242l34-40 34 40" fill="none" stroke="#FAFAFA" stroke-width="24" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Smile _ / gentle curve -->
+  <path d="M210 302q46 34 92 0" fill="none" stroke="#FAFAFA" stroke-width="24" stroke-linecap="round"/>
+  <!-- Flash dot -->
+  <circle cx="364" cy="148" r="18" fill="#F43F5E"/>
+</svg>

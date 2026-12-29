@@ -1,0 +1,6 @@
+{
+  "name": "Daylight",
+  "description": "A visual social media app for sharing photography, stories, likes, comments, follows, and direct messages.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
